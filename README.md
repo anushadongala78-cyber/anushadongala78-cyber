@@ -2,6 +2,8 @@
 
 This portfolio explores defensive cybersecurity through reproducible projects and synthetic data.
 
+The [casebook](CASEBOOK.md) links each demo to a review question.
+
 | Project | What to try |
 | --- | --- |
 | [Auth Triage Lab](https://github.com/anushadongala78-cyber/auth-triage-lab) | Turn synthetic sign-in events into a review queue with supporting event IDs. |
