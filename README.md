@@ -14,3 +14,5 @@ The [casebook](CASEBOOK.md) links each demo to a review question.
 | [Access Review](https://github.com/anushadongala78-cyber/access-review) | Compare sample application permissions with a role policy. |
 
 [LinkedIn](https://www.linkedin.com/in/anusha-dongala-2ab854451/)
+
+See [Run the portfolio labs in PowerShell](docs/windows-lab-quickstart.md).
